@@ -13,7 +13,7 @@ Scripts **.docx to DMU**, **Deplanarize CAF**, **DMU to .docx**, and **Build Met
 
 Here is the current tool set. Click on a tool name to jump to its documentation. 
 
-|[WikiImages/toolset_icon.png][WikiImages/toolset_icon.png] Cartography       |[WikiImages/toolset_icon.png][WikiImages/toolset_icon.png] Create         |        and Edit       |[WikiImages/toolset_icon.png][WikiImages/toolset_icon.png] Finalize   |
+|[[WikiImages/toolset_icon.png]][[WikiImages/toolset_icon.png]] Cartography       |[[WikiImages/toolset_icon.png]][[WikiImages/toolset_icon.png]] Create         |        and Edit       |[[WikiImages/toolset_icon.png]][[WikiImages/toolset_icon.png]] Finalize   |
 | :------------------------: | ------------------------------: | :--------------------- | ------------ |
 |[Inclination Numbers](#inclination-numbers)|[A La Carte GeMS](#a-la-carte-gems)|[Make Polygons](#make-polygons)|[Build Metadata](#build-metadata)|
 |[Set PlotAtScale Values](#set-plotatscale-values)|[Attribute by Key Values](#attribute-by-key-values)|[Make Topology](#make-topology)|[Fix string values](#fix-string-values)|
