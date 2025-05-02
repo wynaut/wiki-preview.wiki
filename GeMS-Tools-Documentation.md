@@ -6,17 +6,42 @@ If you see a need to correct or improve this documentation, please feel free to 
 
 These scripts are far from perfect. When things fail, here are a couple of things to look at.
 
-- Check for unexpected file and directory locks.  Have you Stopped Editing?  Is there another ArcMap process lurking somewhere with a lock on your database?  Quit everything Arc, open Windows Task Manager, check for orphan ArcMap and ArcCatalog process, and restart ArcMap.
-- Some of the scripts appear to run into name-space issues that I (RH) don't understand. Quit ArcMap and try running the script from ArcCatalog.
+- Check for unexpected file and directory locks.  Do you have any unsaved edits?  Is there another ArcGIS process lurking somewhere with a lock on your database?  Quit everything Arc, open Windows Task Manager, check for any orphan ArcGIS process, and restart ArcGIS Pro.
+- Some of the scripts appear to run into name-space issues that I (RH) don't understand. Quit ArcGIS and try running the script from a different project file.
 
-Scripts **.docx to DMU**, **Deplanarize CAF**, **DMU to .docx**, and **FGDC CSDGM2 Metadata** are particularly problematic. MapOutline doesn't handle non-NAD27/NAD83 datums well. 
+Scripts **.docx to DMU**, **Deplanarize CAF**, **DMU to .docx**, and **Build Metadata** are particularly problematic. MapOutline doesn't handle non-NAD27/NAD83 datums well. 
 
 Here is the current tool set. Click on a tool name to jump to its documentation. 
 
+|        Cartography       |        Create and Edit         |        Finalize       |
+| :------------------------: | :------------------------------: | :---------------------: |
+|[Inclination Numbers](#inclination-numbers)|[A La Carte GeMS](#a-la-carte-gems)|[Build Metadata](#build-metadata)|
+|[Set PlotAtScale Values](#set-plotatscale-values)|[Attribute by Key Values](#attribute-by-key-values)|[Fix string values](#fix-string-values)|
+|[Set Symbol Values](#set-symbol-values)|[Compact and Backup](#compact-and-backup)|[Geologic Names Check](#geologic-names-check)|
+|  |[Create New Database](#create-new-database)|[Relationship Classes](#relationship-classes)|
+|  |[Deplanarize CAF](#deplanarize-caf)|[Symbol to RGB](#symbol-to-rgb)|
+|  |[DMU to DOCX](#dmu-to-docx)|[Translate to Shapefiles](#translate-to-shapefiles)|
+|  |[DOCX to DMU](#docx-to-dmu)|[Validate Database](#validate-database)|
+|  |[Export GDB to GPKG](#export-gdb-to-gpkg)|  |
+|  |[Make Polygons](#make-polygons)|   |
+|  |[Make Topology](#make-topology)|   |
+|  |[MapOutline](#map-outline)|  |
+|  |[Project Map Data to Cross Section](#project-map-data-to-cross-section)|  |
+|  |[Rename ID Fields](#rename-id-fields)|   |
+|  |[Reset ID values](#reset-id-values)|   |
+|  |[Submission Directory Tree](#submission-directory-tree)|   |
+|  |[Topology Check](#topology-check)| |
+|<img width="200" height="1">|<img width="200" height="1">|<img width="200" height="1">|
+
+
+
+
+
 | Tool                              | Create and edit database | Cartography | Finalize database | Validate database |
 | --------------------------------- | :----------------------: | :---------------: | :---------: | :-------------------------------: |
-| [(re)Set ID values](https://github.com/usgs/GeMS_Tools/wiki/Reset-ID-Values) |                         |                   | X |  |
-| [DOCX to DMU](https://github.com/usgs/GeMS_Tools/wiki/DOCX-to-DMU) | X | |  |  |
+| [(re)Set ID values](#reset-id-values) |                         |                   | X |  |
+| [DOCX to DMU](#docx-to-dmu) | X | |  |  |
+| [A La Carte GeMS](#a-la-carte-gems)
 | [Attribute by Key Values](#attribute-by-key-values) | X | | |  |
 | [Build Metadata](#build-metadata) | | | X | |
 | [Compact and Backup](#compact-and-backup) | X | | X |  |

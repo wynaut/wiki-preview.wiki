@@ -20,7 +20,7 @@ Grab a bar napkin and sketch out the CMU you think fits your map.
 
 Then, to create the CMU in the GeMS database:
 
-1. Check the **CorrelationOfMapUnits** box when you [create a new database](https://github.com/usgs/GeMS_Tools/wiki/GeMS_ToolsDocumentation#create-new-database).  If you want to add a CMU to an existing database, create a new scratch database (CorrelationOfMapUnits box checked) with the same spatial reference framework as the existing database and copy/paste the scratch CMU into the existing database.
+1. Check the **CorrelationOfMapUnits** box when you [create a new database](https://github.com/usgs/GeMS_Tools/wiki/GeMS_ToolsDocumentation#create-new-database). If you want to add a CMU to an existing database, create a new scratch database (CorrelationOfMapUnits box checked) with the same spatial reference framework as the existing database and copy/paste the scratch CMU into the existing database.
 2. Choose the scale at which you will draw the CMU. (Same as the map scale is convenient.) Write this down someplace, perhaps as a one-line note in 00logfile.txt within the database. Get your agency's specification for minimum CMU box size  (USGS: 0.45" x 0.25") and convert this to map units at your chosen scale
 3. Open up your editing .mxd (ThisProject-edit.mxd). In the **Table of Contents** pane, right-click on MapUnitPolys and select **Save as Layer File...**  *(Note that we assume you have neither filled out the DMU table nor run Set Symbol Values, and that your unit polygons are symbolized by MapUnit)*
 4. Start a new map document (**File** / **New...**) 
