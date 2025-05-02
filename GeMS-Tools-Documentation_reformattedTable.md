@@ -12,6 +12,7 @@ These scripts are far from perfect. When things fail, here are a couple of thing
 Scripts **.docx to DMU**, **Deplanarize CAF**, **DMU to .docx**, and **Build Metadata** are particularly problematic. MapOutline doesn't handle non-NAD27/NAD83 datums well. 
 
 Here is the current tool set. Click on a tool name to jump to its documentation. 
+[[WikiImages/EditorOptions.png]][[WikiImages/StickyMove.png]]
 
 |[[WikiImages/toolset_icon.png]][[WikiImages/toolset_icon.png]] Cartography       |[[WikiImages/toolset_icon.png]][[WikiImages/toolset_icon.png]] Create         |        and Edit       |[[WikiImages/toolset_icon.png]][[WikiImages/toolset_icon.png]] Finalize   |
 | :------------------------: | ------------------------------: | :--------------------- | ------------ |
