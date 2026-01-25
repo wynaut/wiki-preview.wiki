@@ -13,6 +13,51 @@ Scripts **.docx to DMU**, **Deplanarize CAF**, **DMU to .docx**, and **Build Met
 
 Here is the current tool set. Click on a tool name to jump to its documentation. 
 
+<html><body>
+<!--StartFragment--><html><head></head><body>
+[[WikiImages/toolset_icon.png]] Cartography | [[WikiImages/toolset_icon.png]] Create and Edit | [[WikiImages/toolset_icon.png]] Finalize
+-- | -- | --
+Inclination Numbers | A La Carte GeMS | Build Metadata
+Set PlotAtScale Values | Make Polygons | Fix string values
+Set Symbol Values | Attribute by Key Values | Geologic Names Check
+  | Make Topology | Relationship Classes
+  | Compact and Backup | Symbol to RGB
+  | MapOutline | Translate to Shapefiles
+  | Create New Database | Validate Database
+  | Project Map Data to Cross Section |  
+  | Deplanarize CAF |  
+  | Rename ID Fields |  
+  | DMU to DOCX |  
+  | Reset ID values |  
+  | DOCX to DMU |  
+  | Submission Directory Tree |  
+  | Export GDB to GPKG |  
+  | Topology Check |  
+  |   |  
+
+</body></html><!--EndFragment-->
+</body>
+</html>|    [[WikiImages/toolset_icon.png]] Cartography    | [[WikiImages/toolset_icon.png]] Create and Edit                         | [[WikiImages/toolset_icon.png]] Finalize            |
+| :-----------------------------------------------: | :---------------------------------------------------------------------- | --------------------------------------------------- |
+|    [[Inclination Numbers](https://github.com/wynaut/wiki-preview/wiki/GeMS-Tools-Documentation_reformattedTable/_edit#inclination-numbers)](#inclination-numbers)    | [[A La Carte GeMS](https://github.com/wynaut/wiki-preview/wiki/GeMS-Tools-Documentation_reformattedTable/_edit#a-la-carte-gems)](#a-la-carte-gems)                                     | [[Build Metadata](https://github.com/wynaut/wiki-preview/wiki/GeMS-Tools-Documentation_reformattedTable/_edit#build-metadata)](#build-metadata)                   |
+| [[Set PlotAtScale Values](https://github.com/wynaut/wiki-preview/wiki/GeMS-Tools-Documentation_reformattedTable/_edit#set-plotatscale-values)](#set-plotatscale-values) | [[Make Polygons](https://github.com/wynaut/wiki-preview/wiki/GeMS-Tools-Documentation_reformattedTable/_edit#make-polygons)](#make-polygons)                                         | [[Fix string values](https://github.com/wynaut/wiki-preview/wiki/GeMS-Tools-Documentation_reformattedTable/_edit#fix-string-values)](#fix-string-values)             |
+|      [[Set Symbol Values](https://github.com/wynaut/wiki-preview/wiki/GeMS-Tools-Documentation_reformattedTable/_edit#set-symbol-values)](#set-symbol-values)      | [[Attribute by Key Values](https://github.com/wynaut/wiki-preview/wiki/GeMS-Tools-Documentation_reformattedTable/_edit#attribute-by-key-values)](#attribute-by-key-values)                     | [[Geologic Names Check](https://github.com/wynaut/wiki-preview/wiki/GeMS-Tools-Documentation_reformattedTable/_edit#geologic-names-check)](#geologic-names-check)       |
+|                                                   | [[Make Topology](https://github.com/wynaut/wiki-preview/wiki/GeMS-Tools-Documentation_reformattedTable/_edit#make-topology)](#make-topology)                                         | [[Relationship Classes](https://github.com/wynaut/wiki-preview/wiki/GeMS-Tools-Documentation_reformattedTable/_edit#relationship-classes)](#relationship-classes)       |
+|                                                   | [[Compact and Backup](https://github.com/wynaut/wiki-preview/wiki/GeMS-Tools-Documentation_reformattedTable/_edit#compact-and-backup)](#compact-and-backup)                               | [[Symbol to RGB](https://github.com/wynaut/wiki-preview/wiki/GeMS-Tools-Documentation_reformattedTable/_edit#symbol-to-rgb)](#symbol-to-rgb)                     |
+|                                                   | [[MapOutline](https://github.com/wynaut/wiki-preview/wiki/GeMS-Tools-Documentation_reformattedTable/_edit#map-outline)](#map-outline)                                              | [[Translate to Shapefiles](https://github.com/wynaut/wiki-preview/wiki/GeMS-Tools-Documentation_reformattedTable/_edit#translate-to-shapefiles)](#translate-to-shapefiles) |
+|                                                   | [[Create New Database](https://github.com/wynaut/wiki-preview/wiki/GeMS-Tools-Documentation_reformattedTable/_edit#create-new-database)](#create-new-database)                             | [[Validate Database](https://github.com/wynaut/wiki-preview/wiki/GeMS-Tools-Documentation_reformattedTable/_edit#validate-database)](#validate-database)             |
+|                                                   | [[Project Map Data to Cross Section](https://github.com/wynaut/wiki-preview/wiki/GeMS-Tools-Documentation_reformattedTable/_edit#project-map-data-to-cross-section)](#project-map-data-to-cross-section) |                                                     |
+|                                                   | [[Deplanarize CAF](https://github.com/wynaut/wiki-preview/wiki/GeMS-Tools-Documentation_reformattedTable/_edit#deplanarize-caf)](#deplanarize-caf)                                     |                                                     |
+|                                                   | [[Rename ID Fields](https://github.com/wynaut/wiki-preview/wiki/GeMS-Tools-Documentation_reformattedTable/_edit#rename-id-fields)](#rename-id-fields)                                   |                                                     |
+|                                                   | [[DMU to DOCX](https://github.com/wynaut/wiki-preview/wiki/GeMS-Tools-Documentation_reformattedTable/_edit#dmu-to-docx)](#dmu-to-docx)                                             |                                                     |
+|                                                   | [[Reset ID values](https://github.com/wynaut/wiki-preview/wiki/GeMS-Tools-Documentation_reformattedTable/_edit#reset-id-values)](#reset-id-values)                                     |                                                     |
+|                                                   | [[DOCX to DMU](https://github.com/wynaut/wiki-preview/wiki/GeMS-Tools-Documentation_reformattedTable/_edit#docx-to-dmu)](#docx-to-dmu)                                             |                                                     |
+|                                                   | [[Submission Directory Tree](https://github.com/wynaut/wiki-preview/wiki/GeMS-Tools-Documentation_reformattedTable/_edit#submission-directory-tree)](#submission-directory-tree)                 |                                                     |
+|                                                   | [[Export GDB to GPKG](https://github.com/wynaut/wiki-preview/wiki/GeMS-Tools-Documentation_reformattedTable/_edit#export-gdb-to-gpkg)](#export-gdb-to-gpkg)                               |                                                     |
+|                                                   | [[Topology Check](https://github.com/wynaut/wiki-preview/wiki/GeMS-Tools-Documentation_reformattedTable/_edit#topology-check)](#topology-check)                                       |                                                     |
+|            <img width="200" height="1">           | <img width="300" height="1">                                            | <img width="200" height="1">                        |
+
+
 |[[WikiImages/toolset_icon.png]] Cartography       |[[WikiImages/toolset_icon.png]] Create         |        and Edit       |[[WikiImages/toolset_icon.png]] Finalize   |
 | :------------------------: | ------------------------------: | :--------------------- | ------------ |
 |[Inclination Numbers](#inclination-numbers)|[A La Carte GeMS](#a-la-carte-gems)|[Make Polygons](#make-polygons)|[Build Metadata](#build-metadata)|
