@@ -33,24 +33,6 @@ Here is the current tool set. Click on a tool name to jump to its documentation.
 |  | [Topology Check](#topology-check) |  |
 | <img width="200" height="1"> | <img width="300" height="1"> | <img width="200" height="1"> |
 
-
-
-|[[WikiImages/toolset_icon.png]] Cartography       |[[WikiImages/toolset_icon.png]] Create         |        and Edit       |[[WikiImages/toolset_icon.png]] Finalize   |
-| :------------------------: | ------------------------------: | :--------------------- | ------------ |
-|[Inclination Numbers](#inclination-numbers)|[A La Carte GeMS](#a-la-carte-gems)|[Make Polygons](#make-polygons)|[Build Metadata](#build-metadata)|
-|[Set PlotAtScale Values](#set-plotatscale-values)|[Attribute by Key Values](#attribute-by-key-values)|[Make Topology](#make-topology)|[Fix string values](#fix-string-values)|
-|[Set Symbol Values](#set-symbol-values)|[Compact and Backup](#compact-and-backup)|[MapOutline](#map-outline)|[Geologic Names Check](#geologic-names-check)|
-|  |[Create New Database](#create-new-database)|[Project Map Data to Cross Section](#project-map-data-to-cross-section)|[Relationship Classes](#relationship-classes)|
-|  |[Deplanarize CAF](#deplanarize-caf)|[Rename ID Fields](#rename-id-fields)|[Symbol to RGB](#symbol-to-rgb)|
-|  |[DMU to DOCX](#dmu-to-docx)|[Reset ID values](#reset-id-values)|[Translate to Shapefiles](#translate-to-shapefiles)|
-|  |[DOCX to DMU](#docx-to-dmu)|[Submission Directory Tree](#submission-directory-tree)|[Validate Database](#validate-database)|
-|  |[Export GDB to GPKG](#export-gdb-to-gpkg)|[Topology Check](#topology-check)|  |
-|<img width="200" height="1">|<img width="200" height="1">|<img width="250" height="1">|<img width="200" height="1">|
-
-
-
-
-
 | Tool                              | Create and edit database | Cartography | Finalize database | Validate database |
 | --------------------------------- | :----------------------: | :---------------: | :---------: | :-------------------------------: |
 | [(re)Set ID values](#reset-id-values) |                         |                   | X |  |
