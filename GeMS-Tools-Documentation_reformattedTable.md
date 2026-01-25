@@ -14,7 +14,7 @@ Scripts **.docx to DMU**, **Deplanarize CAF**, **DMU to .docx**, and **Build Met
 Here is the current tool set. Click on a tool name to jump to its documentation. 
 
 | [[WikiImages/toolset_icon.png]] Cartography | [[WikiImages/toolset_icon.png]] Create and Edit | [[WikiImages/toolset_icon.png]] Finalize |
-| :------------------------: | :-------------------------------------------- | ------------ |
+| :------------------------: | :----------------------------: | :------------------------: |
 | [Inclination Numbers](#inclination-numbers) | [A La Carte GeMS](#a-la-carte-gems) | [Build Metadata](#build-metadata) |
 | [Set PlotAtScale Values](#set-plotatscale-values) | [Make Polygons](#make-polygons) | [Fix string values](#fix-string-values) |
 | [Set Symbol Values](#set-symbol-values) | [Attribute by Key Values](#attribute-by-key-values) | [Geologic Names Check](#geologic-names-check) |
@@ -32,6 +32,7 @@ Here is the current tool set. Click on a tool name to jump to its documentation.
 |  | [Export GDB to GPKG](#export-gdb-to-gpkg) |  |
 |  | [Topology Check](#topology-check) |  |
 | <img width="200" height="1"> | <img width="300" height="1"> | <img width="200" height="1"> |
+
 
 | Tool                              | Create and edit database | Cartography | Finalize database | Validate database |
 | --------------------------------- | :----------------------: | :---------------: | :---------: | :-------------------------------: |
